@@ -1,0 +1,21 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    background-color: rgb(114, 26, 4);
+    color: #cacacf;
+}
+
+
+
+.container{
+    display: grid;
+    padding: 8px 14px;
+    border: 100px solid rgb(114, 26, 4);
+    padding: 100px;
+    border-radius: 10px;
+    background-color: rgb(34, 35, 43);
+}
+
+img{
+    border-radius: 9px;
+}
